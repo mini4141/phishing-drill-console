@@ -296,7 +296,8 @@ resource "aws_cloudfront_function" "spa" {
   code    = <<-JS
     function handler(event) {
       var r = event.request;
-      if (r.uri.indexOf('.') === -1) r.uri = '/index.html';
+      // Dots also appear in tokens and employee ids, so only real static file extensions are served as files.
+      if (!/.(js|css|html|png|svg|ico|json|map|woff2?|txt)$/.test(r.uri)) r.uri = '/index.html';
       return r;
     }
   JS

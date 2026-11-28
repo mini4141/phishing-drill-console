@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="63.56595">
+<testsuite name="e2e\flow.spec.ts" timestamp="2026-11-28T08:40:17.995Z" hostname="e2e" tests="1" failures="0" skipped="0" time="61.782" errors="0">
+<testcase name="admin signs in, imports the directory, builds a template, runs a campaign and reads the funnel" classname="e2e\flow.spec.ts" time="61.782">
+</testcase>
+</testsuite>
+</testsuites>

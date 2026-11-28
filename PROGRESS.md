@@ -33,15 +33,15 @@ Resume from the first unticked item. Phase gates are in `CLAUDE.md` §5.
 - [x] `scripts/test-all.sh` green, CI green on `main`, proof index complete
 
 ## Phase 2: AWS
-- [ ] `aws sts get-caller-identity` ok
-- [ ] `scripts/deploy.sh` ok (terraform apply, upload web + add-in, seed, cloud e2e, scheduled launch)
-- [ ] screenshots 01-cf-dashboard, 02-cf-mailbox-viewer, 03-cf-landing, 04-cf-funnel
-- [ ] `logs/eventbridge-schedule-fired.log`, `logs/sqs-worker.log`, `resources.txt`
-- [ ] `tests/playwright-cloud/`
+- [x] `aws sts get-caller-identity` ok
+- [x] `scripts/deploy.sh` ok (terraform apply, upload web + add-in, seed, cloud e2e, scheduled launch)
+- [x] screenshots 01-cf-dashboard, 02-cf-mailbox-viewer, 03-cf-landing, 04-cf-funnel
+- [x] `logs/eventbridge-schedule-fired.log`, `logs/sqs-worker.log`, `resources.txt`
+- [x] `tests/playwright-cloud/`
 
 ## Phase 3: destroy
-- [ ] `scripts/destroy.sh` ok
-- [ ] `scripts/verify-destroyed.sh` ok, output in `proof/phase3-destroy/verify-destroyed.txt`
+- [x] `scripts/destroy.sh` ok
+- [x] `scripts/verify-destroyed.sh` ok, output in `proof/phase3-destroy/verify-destroyed.txt`
 
 ## Phase 4: write-up
-- [ ] `docs/PORTFOLIO.md`, `README.md`, `docs/AI_USAGE.md`, everything pushed
+- [x] `docs/PORTFOLIO.md`, `README.md`, `docs/AI_USAGE.md`, everything pushed

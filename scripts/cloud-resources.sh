@@ -22,9 +22,9 @@ OUT="$ROOT/proof/phase2-cloud/resources.txt"
   echo; echo "## S3"
   aws s3api list-buckets --query "Buckets[?starts_with(Name,'pdc-')].Name" --output json
   echo; echo "## CloudWatch log groups"
-  aws logs describe-log-groups --log-group-name-prefix "/aws/lambda/$NAME" --query 'logGroups[].{Name:logGroupName,Retention:retentionInDays}' --output table
+  MSYS_NO_PATHCONV=1 aws logs describe-log-groups --log-group-name-prefix "/aws/lambda/$NAME" --query 'logGroups[].{Name:logGroupName,Retention:retentionInDays}' --output table
   echo; echo "## CloudWatch metric (worker invocations)"
 } > "$OUT"
 # Render the metric graph as an image (no console login needed).
-aws cloudwatch get-metric-widget-image --output text --query MetricWidgetImage --metric-widget "{\"metrics\":[[\"AWS/Lambda\",\"Invocations\",\"FunctionName\",\"$(tfout worker_function)\"],[\"AWS/Lambda\",\"Invocations\",\"FunctionName\",\"$(tfout api_function)\"]],\"view\":\"timeSeries\",\"stat\":\"Sum\",\"period\":60,\"start\":\"-PT1H\",\"width\":900,\"height\":300,\"title\":\"Lambda invocations\",\"region\":\"$AWS_REGION\"}" | base64 -d > "$ROOT/proof/phase2-cloud/screenshots/05-cloudwatch-lambda-invocations.png" || echo "metric image unavailable" >> "$OUT"
+aws cloudwatch get-metric-widget-image --output json --metric-widget "{\"metrics\":[[\"AWS/Lambda\",\"Invocations\",\"FunctionName\",\"$(tfout worker_function)\"],[\"AWS/Lambda\",\"Invocations\",\"FunctionName\",\"$(tfout api_function)\"]],\"view\":\"timeSeries\",\"stat\":\"Sum\",\"period\":60,\"start\":\"-PT1H\",\"width\":900,\"height\":300,\"title\":\"Lambda invocations\",\"region\":\"$AWS_REGION\"}" | node -e 'const j=JSON.parse(require("fs").readFileSync(0));require("fs").writeFileSync(process.argv[1],Buffer.from(j.MetricWidgetImage,"base64"))' "$ROOT/proof/phase2-cloud/screenshots/05-cloudwatch-lambda-invocations.png" || echo "metric image unavailable" >> "$OUT"
 redact "$OUT"

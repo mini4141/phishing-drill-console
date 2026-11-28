@@ -12,3 +12,9 @@ One line each: date, decision, reason.
 - 2026-11-28 Wizard draft autosaves to `localStorage`. Reason: simplest option that satisfies "draft autosaves".
 - 2026-11-28 SPA fallback on CloudFront is a viewer-request CloudFront Function, not custom error responses. Reason: custom error responses are distribution-wide and would rewrite API 404s.
 - 2026-11-28 Demo history for dashboards is seeded by `api/cmd/seed` writing straight to the store. Reason: no dev-only HTTP endpoints in the API.
+- 2026-11-28 SvelteKit 2 / Vite 7 / TypeScript 5 pinned (latest majors installed SvelteKit 3 / Vite 8 / TS 7, which the spec and tooling do not target).
+- 2026-11-28 API request contexts are detached from client cancellation (`context.WithoutCancel`). Reason: Vite's dev proxy on Node 24 cancelled in-flight writes.
+- 2026-11-28 CloudFront SPA function serves only known static extensions as files. Reason: tokens and employee ids contain dots.
+- 2026-11-28 Lambda zips are built by Terraform `archive_file` with mode 0755 from `bootstrap` binaries built by `scripts/deploy.sh`.
+- 2026-11-28 Playwright visual snapshots are Windows-only; CI runs e2e + Storybook checks without snapshot comparison.
+- 2026-11-28 Lighthouse attaches to a Chromium started with a debugging port (Playwright's pipe transport is not usable by Lighthouse).

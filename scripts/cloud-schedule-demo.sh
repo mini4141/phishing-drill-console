@@ -27,12 +27,13 @@ for i in $(seq 1 60); do
   [ "$STATUS" = "running" ] && break
   sleep 5
 done
+sleep 25   # CloudWatch Logs ingestion lag
 {
   echo "## campaign status after the schedule time: $STATUS"
   echo "## worker Lambda log lines for this campaign"
-  aws logs filter-log-events --log-group-name "/aws/lambda/$WORKER" --start-time "$START" --filter-pattern "\"$CMP\"" --query 'events[].message' --output text | tr '\t' '\n' | head -40
+  MSYS_NO_PATHCONV=1 aws logs filter-log-events --log-group-name "/aws/lambda/$WORKER" --start-time "$START" --filter-pattern "\"$CMP\"" --query 'events[].message' --output text | tr '\t' '\n' | head -40
 } | tee -a "$LOG"
 redact "$LOG"
 [ "$STATUS" = "running" ] || { echo "scheduled campaign did not run" >&2; exit 1; }
-aws logs filter-log-events --log-group-name "/aws/lambda/$WORKER" --start-time "$START" --query 'events[].message' --output text | tr '\t' '\n' | head -80 > "$P2/logs/sqs-worker.log"
+MSYS_NO_PATHCONV=1 aws logs filter-log-events --log-group-name "/aws/lambda/$WORKER" --start-time "$START" --query 'events[].message' --output text | tr '\t' '\n' | head -80 > "$P2/logs/sqs-worker.log"
 redact "$P2/logs/sqs-worker.log"

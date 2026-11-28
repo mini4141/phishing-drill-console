@@ -1,0 +1,21 @@
+# verify-destroyed 2026-11-28T08:55Z region=ap-southeast-2 profile=phishing-drill-console-deployer
+OK   CloudFront distributions: none
+OK   Lambda functions: none
+OK   API Gateway HTTP APIs: none
+OK   DynamoDB tables: none
+OK   SQS queues: none
+OK   EventBridge schedule groups: none
+OK   S3 buckets: none
+OK   CloudWatch log groups: none
+OK   Lambda event source mappings: none
+OK   IAM roles: none
+OK   CloudFront functions: none
+OK   CloudFront origin access controls: none
+
+## Resource Groups Tagging API (Project=phishing-drill-console)
+tagging API (ap-southeast-2): no resources
+
+aws: [ERROR]: An error occurred (AccessDeniedException) when calling the GetResources operation: User: arn:aws:iam::<ACCOUNT_ID>:user/phishing-drill-console-deployer is not authorized to perform: tag:GetResources with an explicit deny in a service control policy: arn:aws:organizations::<ACCOUNT_ID>:policy/o-43cw2p5ayc/service_control_policy/p-tk28l0ho
+tagging API (us-east-1): no resources
+
+RESULT: nothing billable left

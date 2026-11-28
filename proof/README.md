@@ -31,7 +31,18 @@ Every artifact is produced by a script (`scripts/test-all.sh`, `scripts/capture-
 
 ## Phase 2: AWS (ap-southeast-2)
 
-See [`phase2-cloud/`](phase2-cloud/): `resources.txt`, `screenshots/`, `logs/` (EventBridge schedule firing, SQS worker log, Terraform apply) and `tests/playwright-cloud/`.
+| Artifact | What it proves |
+|---|---|
+| [`resources.txt`](phase2-cloud/resources.txt) | Deployed CloudFront, Lambda, API Gateway, DynamoDB, SQS, Scheduler, S3, log groups |
+| [`screenshots/01-cf-dashboard.png`](phase2-cloud/screenshots/01-cf-dashboard.png) | Console served by CloudFront with real data |
+| [`screenshots/02-cf-mailbox-viewer.png`](phase2-cloud/screenshots/02-cf-mailbox-viewer.png) | Simulated delivery: emails rendered from the S3 mailbox |
+| [`screenshots/03-cf-landing.png`](phase2-cloud/screenshots/03-cf-landing.png) | Drill landing + lesson through CloudFront |
+| [`screenshots/04-cf-funnel.png`](phase2-cloud/screenshots/04-cf-funnel.png) | Campaign funnel computed from DynamoDB events |
+| [`screenshots/05-cloudwatch-lambda-invocations.png`](phase2-cloud/screenshots/05-cloudwatch-lambda-invocations.png) | CloudWatch metric graph rendered from the CLI |
+| [`logs/eventbridge-schedule-fired.log`](phase2-cloud/logs/eventbridge-schedule-fired.log) | One-time schedule created, fired, campaign went to running |
+| [`logs/sqs-worker.log`](phase2-cloud/logs/sqs-worker.log) | Worker Lambda handling launch and deliver jobs from SQS |
+| [`logs/terraform-apply.log`](phase2-cloud/logs/terraform-apply.log) | Terraform apply output |
+| [`tests/playwright-cloud/`](phase2-cloud/tests/playwright-cloud/run.log) | The e2e flow against CloudFront (mailbox viewer instead of Mailpit) |
 
 ## Phase 3: destroy
 

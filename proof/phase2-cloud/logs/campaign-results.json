@@ -1,0 +1,70 @@
+{
+  "campaign": {
+    "id": "c-package-delivery-notice--medium-1128084745",
+    "name": "Package delivery notice (medium)",
+    "template_id": "t-parcelly-delivery",
+    "departments": [
+      "Finance",
+      "Sales"
+    ],
+    "lesson_id": "default",
+    "status": "running",
+    "base_url": "https://d3gf3qy6wlqpq9.cloudfront.net",
+    "total": 20,
+    "sent": 20,
+    "created_at": "2026-11-28T08:47:45.444Z"
+  },
+  "funnel": {
+    "sent": 20,
+    "opened": 12,
+    "clicked": 6,
+    "submitted": 0,
+    "reported": 3
+  },
+  "open_rate": 0.6,
+  "click_rate": 0.3,
+  "submit_rate": 0,
+  "report_rate": 0.15,
+  "time_to_click": [
+    {
+      "bucket": "lt1m",
+      "count": 6
+    },
+    {
+      "bucket": "1to5m",
+      "count": 0
+    },
+    {
+      "bucket": "5to30m",
+      "count": 0
+    },
+    {
+      "bucket": "gt30m",
+      "count": 0
+    }
+  ],
+  "by_department": [
+    {
+      "department": "Finance",
+      "employees": 0,
+      "sent": 10,
+      "opened": 6,
+      "clicked": 4,
+      "submitted": 0,
+      "reported": 1,
+      "click_rate": 0.4,
+      "report_rate": 0.1
+    },
+    {
+      "department": "Sales",
+      "employees": 0,
+      "sent": 10,
+      "opened": 6,
+      "clicked": 2,
+      "submitted": 0,
+      "reported": 2,
+      "click_rate": 0.2,
+      "report_rate": 0.2
+    }
+  ]
+}

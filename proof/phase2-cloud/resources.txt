@@ -1,0 +1,89 @@
+# Deployed resources (2026-11-28T08:48Z), region ap-southeast-2
+
+## terraform outputs
+api_endpoint = "https://jl3kcuj23g.execute-api.ap-southeast-2.amazonaws.com"
+api_function = "phishing-drill-console-api"
+cloudfront_id = "E3CZFO87VCKK8V"
+cloudfront_url = "https://d3gf3qy6wlqpq9.cloudfront.net"
+mailbox_bucket = "pdc-mailbox-<ACCOUNT_ID>"
+queue_url = "https://sqs.ap-southeast-2.amazonaws.com/<ACCOUNT_ID>/phishing-drill-console-jobs"
+schedule_group = "phishing-drill-console"
+site_bucket = "pdc-site-<ACCOUNT_ID>"
+table = "phishing-drill-console"
+worker_function = "phishing-drill-console-worker"
+
+## CloudFront
+{
+    "Status": "Deployed",
+    "Domain": "d3gf3qy6wlqpq9.cloudfront.net",
+    "PriceClass": "PriceClass_100",
+    "Origins": [
+        "site",
+        "api"
+    ],
+    "Behaviors": [
+        "/api/*",
+        "/t/*"
+    ]
+}
+
+## Lambda
+-------------------------------------------------------------------------
+|                             ListFunctions                             |
++-------+---------+---------------------------------+-------------------+
+| Arch  | Memory  |              Name               |      Runtime      |
++-------+---------+---------------------------------+-------------------+
+|  arm64|  256    |  phishing-drill-console-api     |  provided.al2023  |
+|  arm64|  256    |  phishing-drill-console-worker  |  provided.al2023  |
++-------+---------+---------------------------------+-------------------+
+
+## API Gateway
+-----------------------------------------------------------------------------
+|                                  GetApis                                  |
++----------+----------------------------------------------------------------+
+|  Endpoint|  https://jl3kcuj23g.execute-api.ap-southeast-2.amazonaws.com   |
+|  Name    |  phishing-drill-console                                        |
+|  Protocol|  HTTP                                                          |
++----------+----------------------------------------------------------------+
+
+## DynamoDB
+{
+    "Name": "phishing-drill-console",
+    "Billing": "PAY_PER_REQUEST",
+    "Items": 0,
+    "GSI": [
+        "GSI1"
+    ]
+}
+
+## SQS
+{
+    "Attributes": {
+        "QueueArn": "arn:aws:sqs:ap-southeast-2:<ACCOUNT_ID>:phishing-drill-console-jobs",
+        "VisibilityTimeout": "60"
+    }
+}
+
+## EventBridge Scheduler
+[
+    "phishing-drill-console"
+]
+
+## S3
+[
+    "pdc-mailbox-<ACCOUNT_ID>",
+    "pdc-site-<ACCOUNT_ID>"
+]
+
+## CloudWatch log groups
+------------------------------------------------------------
+|                     DescribeLogGroups                    |
++---------------------------------------------+------------+
+|                    Name                     | Retention  |
++---------------------------------------------+------------+
+|  /aws/lambda/phishing-drill-console-api     |  1         |
+|  /aws/lambda/phishing-drill-console-worker  |  1         |
++---------------------------------------------+------------+
+
+## CloudWatch metric (worker invocations)
+metric image unavailable

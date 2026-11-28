@@ -1,0 +1,5 @@
+{
+    "UserId": "AIDAUMWDPIHWMR23YVT5T",
+    "Account": "<ACCOUNT_ID>",
+    "Arn": "arn:aws:iam::<ACCOUNT_ID>:user/phishing-drill-console-deployer"
+}

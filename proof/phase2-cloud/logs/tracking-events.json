@@ -1,0 +1,314 @@
+{
+  "campaign": "c-package-delivery-notice--medium-1128084745",
+  "count": 44,
+  "events": [
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-aiko.novak",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.060Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-aiko.tanaka",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.065Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-chen.ito",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.068Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-farah.garcia",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.106Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-farah.ito",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.111Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-hana.kimura",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.134Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-chen.sato",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.146Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-ren.garcia",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.173Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-kaito.kimura",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.178Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-ren.okada",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.195Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-hana.tanaka",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.215Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-mika.patel",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.217Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-uma.okada",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.247Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-kaito.lee",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.250Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-priya.patel",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.264Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-uma.sato",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.282Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-mika.novak",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.285Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-priya.suzuki",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.311Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-wei.lee",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.325Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-wei.suzuki",
+      "kind": "sent",
+      "ts": "2026-11-28T08:47:46.367Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-aiko.novak",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:00.363Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-aiko.tanaka",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:00.773Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-chen.ito",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:01.181Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-chen.sato",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:02.053Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-farah.garcia",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:02.924Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-farah.ito",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:03.337Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-hana.kimura",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:04.190Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-hana.tanaka",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:04.596Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-kaito.kimura",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:05.012Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-kaito.lee",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:05.418Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-mika.novak",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:05.825Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-mika.patel",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:06.226Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-aiko.novak",
+      "kind": "clicked",
+      "ts": "2026-11-28T08:48:06.629Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-aiko.tanaka",
+      "kind": "clicked",
+      "ts": "2026-11-28T08:48:08.078Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-chen.ito",
+      "kind": "clicked",
+      "ts": "2026-11-28T08:48:09.349Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-chen.sato",
+      "kind": "clicked",
+      "ts": "2026-11-28T08:48:10.627Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-farah.garcia",
+      "kind": "clicked",
+      "ts": "2026-11-28T08:48:11.907Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-farah.ito",
+      "kind": "clicked",
+      "ts": "2026-11-28T08:48:13.195Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-hana.kimura",
+      "kind": "reported",
+      "ts": "2026-11-28T08:48:14.962Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-hana.tanaka",
+      "kind": "reported",
+      "ts": "2026-11-28T08:48:15.366Z",
+      "department": "Sales"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-kaito.kimura",
+      "kind": "reported",
+      "ts": "2026-11-28T08:48:16.237Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-kaito.lee",
+      "kind": "opened",
+      "ts": "2026-11-28T08:48:28.703Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-aiko.novak",
+      "kind": "clicked",
+      "ts": "2026-11-28T08:48:30.446Z",
+      "department": "Finance"
+    },
+    {
+      "campaign_id": "c-package-delivery-notice--medium-1128084745",
+      "employee_id": "e-aiko.novak",
+      "kind": "lesson_completed",
+      "ts": "2026-11-28T08:48:33.834Z",
+      "department": "Finance"
+    }
+  ]
+}
