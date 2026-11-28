@@ -1,0 +1,20 @@
+<testsuites id="" name="" tests="7" failures="0" skipped="0" errors="0" time="44.191514">
+<testsuite name="e2e\a11y.spec.ts" timestamp="2026-11-28T08:08:24.796Z" hostname="e2e" tests="6" failures="0" skipped="0" time="17.926" errors="0">
+<testcase name="a11y: login" classname="e2e\a11y.spec.ts" time="3.668">
+</testcase>
+<testcase name="a11y: dashboard" classname="e2e\a11y.spec.ts" time="3.504">
+</testcase>
+<testcase name="a11y: campaigns" classname="e2e\a11y.spec.ts" time="2.465">
+</testcase>
+<testcase name="a11y: wizard" classname="e2e\a11y.spec.ts" time="2.548">
+</testcase>
+<testcase name="a11y: templates" classname="e2e\a11y.spec.ts" time="2.605">
+</testcase>
+<testcase name="a11y: directory" classname="e2e\a11y.spec.ts" time="3.136">
+</testcase>
+</testsuite>
+<testsuite name="e2e\flow.spec.ts" timestamp="2026-11-28T08:08:24.796Z" hostname="e2e" tests="1" failures="0" skipped="0" time="22.391" errors="0">
+<testcase name="admin signs in, imports the directory, builds a template, runs a campaign and reads the funnel" classname="e2e\flow.spec.ts" time="22.391">
+</testcase>
+</testsuite>
+</testsuites>

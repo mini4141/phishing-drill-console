@@ -1,0 +1,20 @@
+<testsuites id="" name="" tests="7" failures="0" skipped="0" errors="0" time="75.00487799999999">
+<testsuite name="visual\visual.spec.ts" timestamp="2026-11-28T08:09:11.640Z" hostname="visual" tests="6" failures="0" skipped="0" time="11.194" errors="0">
+<testcase name="light › dashboard" classname="visual\visual.spec.ts" time="2.447">
+</testcase>
+<testcase name="light › campaign wizard" classname="visual\visual.spec.ts" time="1.544">
+</testcase>
+<testcase name="light › template editor" classname="visual\visual.spec.ts" time="1.639">
+</testcase>
+<testcase name="dark › dashboard" classname="visual\visual.spec.ts" time="2.331">
+</testcase>
+<testcase name="dark › campaign wizard" classname="visual\visual.spec.ts" time="1.699">
+</testcase>
+<testcase name="dark › template editor" classname="visual\visual.spec.ts" time="1.534">
+</testcase>
+</testsuite>
+<testsuite name="visual\stories.spec.ts" timestamp="2026-11-28T08:09:11.640Z" hostname="storybook" tests="1" failures="0" skipped="0" time="58.751" errors="0">
+<testcase name="every story renders, passes its play function and axe, and matches its snapshot" classname="visual\stories.spec.ts" time="58.751">
+</testcase>
+</testsuite>
+</testsuites>

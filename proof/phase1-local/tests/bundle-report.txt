@@ -1,0 +1,22 @@
+# Bundle report (61 files)
+total: raw   483.4 kB, gzip   181.3 kB
+
+   71.0 kB gz    207.0 kB raw  chunks/CS7_agCS.js
+   14.9 kB gz     49.3 kB raw  chunks/WRQdk5Fw.js
+   14.0 kB gz     36.3 kB raw  chunks/CKbwxwK3.js
+   10.1 kB gz     28.4 kB raw  entry/app.CWUspwxI.js
+    9.0 kB gz     23.1 kB raw  chunks/CE8azOdu.js
+    6.6 kB gz     16.2 kB raw  chunks/DQNf1A4e.js
+    4.6 kB gz     10.2 kB raw  chunks/hY6vH0KC.js
+    3.9 kB gz     10.2 kB raw  nodes/5.DooYscKt.js
+    3.5 kB gz      7.5 kB raw  chunks/cx-KmKC3.js
+    3.4 kB gz      8.2 kB raw  chunks/uDX2Oi7n.js
+    3.3 kB gz      8.2 kB raw  nodes/3.CI2-d95x.js
+    2.8 kB gz      6.0 kB raw  chunks/Degh4ohS.js
+    2.7 kB gz      6.5 kB raw  nodes/12.weARvWA8.js
+    2.2 kB gz      4.8 kB raw  chunks/UO5NBd3I.js
+    2.1 kB gz      4.8 kB raw  nodes/8.BArdtGDq.js
+
+budget: total <=   260.0 kB, largest chunk <=   120.0 kB
+PASS
+lazy chart chunk(s): 1

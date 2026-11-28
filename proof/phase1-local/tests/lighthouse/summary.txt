@@ -1,0 +1,7 @@
+performance 95
+accessibility 100
+best-practices 96
+LCP 618 ms
+CLS 0.000
+TBT 272 ms
+PASS (budget: performance >= 70, accessibility >= 90)

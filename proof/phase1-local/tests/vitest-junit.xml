@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="4" failures="0" errors="0" time="1.0784222">
+    <testsuite name="src/lib/features/campaigns/CampaignWizard.test.ts" timestamp="2026-11-28T08:06:31.260Z" hostname="DESKTOP-LSTSC86" tests="1" failures="0" errors="0" skipped="0" time="0.744173">
+        <testcase classname="src/lib/features/campaigns/CampaignWizard.test.ts" name="CampaignWizard &gt; blocks step 1 until name and template are set, then shows the target count" time="0.7404513">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/features/campaigns/wizardSteps.test.ts" timestamp="2026-11-28T08:06:31.263Z" hostname="DESKTOP-LSTSC86" tests="1" failures="0" errors="0" skipped="0" time="0.0519123">
+        <testcase classname="src/lib/features/campaigns/wizardSteps.test.ts" name="CampaignWizard step validation &gt; walks through each step with the right error until valid" time="0.049951">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/features/dashboard/ResultsFunnel.test.ts" timestamp="2026-11-28T08:06:31.265Z" hostname="DESKTOP-LSTSC86" tests="1" failures="0" errors="0" skipped="0" time="0.1381794">
+        <testcase classname="src/lib/features/dashboard/ResultsFunnel.test.ts" name="ResultsFunnel &gt; renders every stage count and a so-what line" time="0.1354121">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/lib/features/templates/TemplatePreview.test.ts" timestamp="2026-11-28T08:06:31.267Z" hostname="DESKTOP-LSTSC86" tests="1" failures="0" errors="0" skipped="0" time="0.1441575">
+        <testcase classname="src/lib/features/templates/TemplatePreview.test.ts" name="TemplatePreview &gt; renders merged sample data in a fully sandboxed iframe" time="0.1408398">
+        </testcase>
+    </testsuite>
+</testsuites>
