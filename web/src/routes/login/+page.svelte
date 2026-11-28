@@ -28,6 +28,7 @@
 <svelte:head><title>{$_('login.title')} · {$_('app.name')}</title></svelte:head>
 
 <main class="login">
+  <h1>{$_('app.name')}</h1>
   <Card title={$_('login.title')}>
     <p class="sub">{$_('login.subtitle')}</p>
     <form onsubmit={submit}>
@@ -48,6 +49,10 @@
   form {
     display: grid;
     gap: var(--space-4);
+  }
+  h1 {
+    font-size: 1.4rem;
+    margin-bottom: var(--space-4);
   }
   .sub {
     color: var(--color-muted);

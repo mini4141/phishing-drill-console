@@ -29,4 +29,5 @@
 
 <svelte:head><title>{$_('wizard.title')} · {$_('app.name')}</title></svelte:head>
 
+<h1>{$_('wizard.title')}</h1>
 <CampaignWizard templates={data.templates} employees={data.employees} onlaunch={launch} />

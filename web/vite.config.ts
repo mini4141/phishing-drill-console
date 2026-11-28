@@ -11,6 +11,7 @@ export default defineConfig({
     proxy: { '/api': api, '^/t/': api, '/healthz': api },
     watch: { ignored: ['**/playwright-report/**', '**/test-results/**', '**/storybook-static/**'] }
   },
+  preview: { proxy: { '/api': api, '^/t/': api } },
   build: { chunkSizeWarningLimit: 250 },
   test: {
     environment: 'jsdom',

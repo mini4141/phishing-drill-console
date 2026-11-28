@@ -19,11 +19,13 @@ jobs:
 
   web:
     runs-on: ubuntu-latest
+    env:
+      CHROMATIC_PROJECT_TOKEN: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
         with:
-          version: 10
+          version: 12
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -51,8 +53,6 @@ jobs:
         if: ${{ env.CHROMATIC_PROJECT_TOKEN != '' }}
         run: pnpm dlx chromatic --exit-zero-on-changes
         working-directory: web
-        env:
-          CHROMATIC_PROJECT_TOKEN: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
 
   e2e:
     runs-on: ubuntu-latest
@@ -64,7 +64,7 @@ jobs:
           go-version-file: api/go.mod
       - uses: pnpm/action-setup@v4
         with:
-          version: 10
+          version: 12
       - uses: actions/setup-node@v4
         with:
           node-version: 24

@@ -16,6 +16,8 @@ export default defineConfig({
     ['junit', { outputFile: process.env.PW_JUNIT ?? 'test-results/junit.xml' }]
   ],
   use: { baseURL, locale: 'en-US', timezoneId: 'UTC', viewport: { width: 1280, height: 900 }, trace: 'retain-on-failure' },
+  // Static server for the built Storybook (used by the storybook project).
+  webServer: cloud ? undefined : { command: 'node tests/serve-static.mjs storybook-static 6006', port: 6006, reuseExistingServer: true },
   projects: [
     { name: 'e2e', testDir: './tests/e2e', testMatch: cloud ? /flow\.spec\.ts/ : /.*\.spec\.ts/ },
     // Visual snapshots are platform specific, so CI runs only the e2e and storybook projects.

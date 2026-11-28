@@ -67,7 +67,7 @@
   }
 </script>
 
-<Card title={$_('wizard.title')}>
+<Card>
   <div class="wizard">
     <Stepper steps={STEP_KEYS.map((k) => $_(`wizard.steps.${k}`))} current={step} />
 

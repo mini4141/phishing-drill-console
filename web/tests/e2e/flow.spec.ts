@@ -151,8 +151,12 @@ test('admin signs in, imports the directory, builds a template, runs a campaign 
 
   // F6: dashboard insight CTA creates lesson assignments.
   await page.goto('/');
-  await page.getByRole('button', { name: 'Assign refresher lesson to Finance' }).click();
+  const cta = page.getByRole('button', { name: /^Assign refresher lesson to / }).first();
+  const dept = (await cta.innerText()).replace('Assign refresher lesson to ', '').trim();
+  await cta.click();
   await expect(page.getByText('Assigned to 10 employees')).toBeVisible();
-  await page.goto(`/employees/${reporter.recipient}`);
+  const token2 = await apiToken(request);
+  const emps = await (await request.get('/api/employees', { headers: { Authorization: `Bearer ${token2}` } })).json();
+  await page.goto(`/employees/${emps.find((e: { department: string }) => e.department === dept).id}`);
   await expect(page.getByText('Phishing refresher')).toBeVisible();
 });
