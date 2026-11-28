@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { page } from '$app/state';
   import { _ } from 'svelte-i18n';
   import TemplateEditor from '$lib/features/templates/TemplateEditor.svelte';
 
@@ -9,5 +10,5 @@
 
 <h1>{data.template.name || $_('templates.new')}</h1>
 {#key data.template.id}
-  <TemplateEditor template={data.template} />
+  <TemplateEditor template={data.template} saved={page.url.searchParams.has('saved')} />
 {/key}

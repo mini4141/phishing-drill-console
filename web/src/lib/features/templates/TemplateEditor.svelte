@@ -9,8 +9,9 @@
 
   interface Props {
     template: Template;
+    saved?: boolean; // true right after creating (the page is re-keyed on the new id)
   }
-  let { template }: Props = $props();
+  let { template, saved = false }: Props = $props();
 
   // The editor is re-created per template (keyed in the page), so initial values are intended.
   /* svelte-ignore state_referenced_locally */
@@ -29,7 +30,8 @@
   let body = $state(template.body_html);
   /* svelte-ignore state_referenced_locally */
   let flags = $state(template.red_flags.map((f) => f.text).join('\n'));
-  let status = $state<'idle' | 'saving' | 'saved' | 'error'>('idle');
+  /* svelte-ignore state_referenced_locally */
+  let status = $state<'idle' | 'saving' | 'saved' | 'error'>(saved ? 'saved' : 'idle');
 
   async function save(e: SubmitEvent) {
     e.preventDefault();
@@ -58,7 +60,7 @@
       return;
     }
     status = 'saved';
-    if (!template.id) await goto(`/templates/${res.data.id}`, { invalidateAll: true });
+    if (!template.id) await goto(`/templates/${res.data.id}?saved=1`, { invalidateAll: true });
   }
 </script>
 
