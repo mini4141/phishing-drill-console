@@ -1,0 +1,51 @@
+name,email,department,manager
+Aiko Tanaka,aiko.tanaka@corp.test,Finance,
+Hana Kimura,hana.kimura@corp.test,Sales,
+Ono Garcia,ono.garcia@corp.test,Engineering,
+Vik Patel,vik.patel@corp.test,HR,
+Daichi Suzuki,daichi.suzuki@corp.test,Operations,
+Kaito Lee,kaito.lee@corp.test,Finance,Aiko Tanaka
+Ren Okada,ren.okada@corp.test,Sales,Hana Tanaka
+Yuki Sato,yuki.sato@corp.test,Engineering,Ono Tanaka
+Goro Ito,goro.ito@corp.test,HR,Vik Tanaka
+Noah Novak,noah.novak@corp.test,Operations,Daichi Tanaka
+Uma Sato,uma.sato@corp.test,Finance,Aiko Tanaka
+Chen Ito,chen.ito@corp.test,Sales,Hana Tanaka
+Jun Novak,jun.novak@corp.test,Engineering,Ono Tanaka
+Quinn Tanaka,quinn.tanaka@corp.test,HR,Vik Tanaka
+Xena Kimura,xena.kimura@corp.test,Operations,Daichi Tanaka
+Farah Garcia,farah.garcia@corp.test,Finance,Aiko Tanaka
+Mika Patel,mika.patel@corp.test,Sales,Hana Tanaka
+Taro Suzuki,taro.suzuki@corp.test,Engineering,Ono Tanaka
+Ben Lee,ben.lee@corp.test,HR,Vik Tanaka
+Ivan Okada,ivan.okada@corp.test,Operations,Daichi Tanaka
+Priya Suzuki,priya.suzuki@corp.test,Finance,Aiko Tanaka
+Wei Lee,wei.lee@corp.test,Sales,Hana Tanaka
+Emi Okada,emi.okada@corp.test,Engineering,Ono Tanaka
+Lena Sato,lena.sato@corp.test,HR,Vik Tanaka
+Sara Ito,sara.ito@corp.test,Operations,Daichi Tanaka
+Aiko Novak,aiko.novak@corp.test,Finance,Aiko Tanaka
+Hana Tanaka,hana.tanaka@corp.test,Sales,Hana Tanaka
+Ono Kimura,ono.kimura@corp.test,Engineering,Ono Tanaka
+Vik Garcia,vik.garcia@corp.test,HR,Vik Tanaka
+Daichi Patel,daichi.patel@corp.test,Operations,Daichi Tanaka
+Kaito Kimura,kaito.kimura@corp.test,Finance,Aiko Tanaka
+Ren Garcia,ren.garcia@corp.test,Sales,Hana Tanaka
+Yuki Patel,yuki.patel@corp.test,Engineering,Ono Tanaka
+Goro Suzuki,goro.suzuki@corp.test,HR,Vik Tanaka
+Noah Lee,noah.lee@corp.test,Operations,Daichi Tanaka
+Uma Okada,uma.okada@corp.test,Finance,Aiko Tanaka
+Chen Sato,chen.sato@corp.test,Sales,Hana Tanaka
+Jun Ito,jun.ito@corp.test,Engineering,Ono Tanaka
+Quinn Novak,quinn.novak@corp.test,HR,Vik Tanaka
+Xena Tanaka,xena.tanaka@corp.test,Operations,Daichi Tanaka
+Farah Ito,farah.ito@corp.test,Finance,Aiko Tanaka
+Mika Novak,mika.novak@corp.test,Sales,Hana Tanaka
+Taro Tanaka,taro.tanaka@corp.test,Engineering,Ono Tanaka
+Ben Kimura,ben.kimura@corp.test,HR,Vik Tanaka
+Ivan Garcia,ivan.garcia@corp.test,Operations,Daichi Tanaka
+Priya Patel,priya.patel@corp.test,Finance,Aiko Tanaka
+Wei Suzuki,wei.suzuki@corp.test,Sales,Hana Tanaka
+Emi Lee,emi.lee@corp.test,Engineering,Ono Tanaka
+Lena Okada,lena.okada@corp.test,HR,Vik Tanaka
+Sara Sato,sara.sato@corp.test,Operations,Daichi Tanaka

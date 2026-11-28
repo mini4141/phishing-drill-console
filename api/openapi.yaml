@@ -1,0 +1,282 @@
+openapi: 3.0.3
+info:
+  title: Phishing Drill Console API
+  version: 1.0.0
+servers:
+  - url: /
+security:
+  - bearer: []
+paths:
+  /api/auth/login:
+    post:
+      operationId: login
+      security: []
+      requestBody: { required: true, content: { application/json: { schema: { $ref: '#/components/schemas/LoginRequest' } } } }
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/LoginResponse' } } } }
+        '401': { $ref: '#/components/responses/Error' }
+  /api/employees:
+    get:
+      operationId: listEmployees
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/Employee' } } } } }
+  /api/employees/import:
+    post:
+      operationId: importEmployees
+      requestBody: { required: true, content: { application/json: { schema: { $ref: '#/components/schemas/ImportRequest' } } } }
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/ImportResult' } } } }
+  /api/employees/{id}/timeline:
+    get:
+      operationId: employeeTimeline
+      parameters: [{ $ref: '#/components/parameters/Id' }]
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/Timeline' } } } }
+        '404': { $ref: '#/components/responses/Error' }
+  /api/templates:
+    get:
+      operationId: listTemplates
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/Template' } } } } }
+    post:
+      operationId: createTemplate
+      requestBody: { required: true, content: { application/json: { schema: { $ref: '#/components/schemas/Template' } } } }
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/Template' } } } }
+        '400': { $ref: '#/components/responses/Error' }
+  /api/templates/{id}:
+    parameters: [{ $ref: '#/components/parameters/Id' }]
+    get:
+      operationId: getTemplate
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/Template' } } } }
+        '404': { $ref: '#/components/responses/Error' }
+    put:
+      operationId: updateTemplate
+      requestBody: { required: true, content: { application/json: { schema: { $ref: '#/components/schemas/Template' } } } }
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/Template' } } } }
+        '400': { $ref: '#/components/responses/Error' }
+  /api/campaigns:
+    get:
+      operationId: listCampaigns
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { type: array, items: { $ref: '#/components/schemas/Campaign' } } } } }
+    post:
+      operationId: createCampaign
+      requestBody: { required: true, content: { application/json: { schema: { $ref: '#/components/schemas/CampaignInput' } } } }
+      responses:
+        '201': { description: created, content: { application/json: { schema: { $ref: '#/components/schemas/Campaign' } } } }
+        '400': { $ref: '#/components/responses/Error' }
+  /api/campaigns/{id}:
+    get:
+      operationId: getCampaign
+      parameters: [{ $ref: '#/components/parameters/Id' }]
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/Campaign' } } } }
+        '404': { $ref: '#/components/responses/Error' }
+  /api/campaigns/{id}/launch:
+    post:
+      operationId: launchCampaign
+      parameters: [{ $ref: '#/components/parameters/Id' }]
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/Campaign' } } } }
+        '404': { $ref: '#/components/responses/Error' }
+  /api/campaigns/{id}/results:
+    get:
+      operationId: campaignResults
+      parameters: [{ $ref: '#/components/parameters/Id' }]
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/Results' } } } }
+        '404': { $ref: '#/components/responses/Error' }
+  /api/dashboard/overview:
+    get:
+      operationId: dashboardOverview
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/Overview' } } } }
+  /api/lessons/assign:
+    post:
+      operationId: assignLessons
+      requestBody: { required: true, content: { application/json: { schema: { type: object, required: [department], properties: { department: { type: string }, title: { type: string } } } } } }
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { type: object, required: [assigned], properties: { assigned: { type: integer } } } } } }
+  /api/lessons/complete:
+    post:
+      operationId: completeLesson
+      security: []
+      requestBody: { required: true, content: { application/json: { schema: { type: object, required: [token, score], properties: { token: { type: string }, score: { type: integer } } } } } }
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { type: object, properties: { completed: { type: boolean } } } } } }
+        '404': { $ref: '#/components/responses/Error' }
+  /api/drill/{token}:
+    get:
+      operationId: drillLanding
+      security: []
+      parameters: [{ name: token, in: path, required: true, schema: { type: string } }]
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/Drill' } } } }
+        '404': { $ref: '#/components/responses/Error' }
+  /api/reports:
+    post:
+      operationId: reportPhishing
+      security: []
+      parameters: [{ name: X-Drill-Campaign, in: header, required: false, schema: { type: string } }]
+      requestBody: { required: true, content: { application/json: { schema: { type: object, properties: { campaign: { type: string }, recipient: { type: string } } } } } }
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { type: object, required: [drill, points], properties: { drill: { type: boolean }, points: { type: integer } } } } } }
+  /api/mailbox:
+    get:
+      operationId: listMailbox
+      parameters: [{ name: campaign, in: query, required: false, schema: { type: string } }]
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { type: object, required: [mode, items], properties: { mode: { type: string }, items: { type: array, items: { $ref: '#/components/schemas/MailEntry' } } } } } } }
+  /api/mailbox/message:
+    get:
+      operationId: getMailboxMessage
+      parameters: [{ name: key, in: query, required: true, schema: { type: string } }]
+      responses:
+        '200': { description: ok, content: { application/json: { schema: { $ref: '#/components/schemas/MailEntry' } } } }
+        '404': { $ref: '#/components/responses/Error' }
+  /healthz:
+    get:
+      operationId: health
+      security: []
+      responses:
+        '200': { description: ok }
+components:
+  securitySchemes:
+    bearer: { type: http, scheme: bearer, bearerFormat: JWT }
+  parameters:
+    Id: { name: id, in: path, required: true, schema: { type: string } }
+  responses:
+    Error: { description: error, content: { application/json: { schema: { type: object, required: [error], properties: { error: { type: string } } } } } }
+  schemas:
+    LoginRequest: { type: object, required: [email, password], properties: { email: { type: string }, password: { type: string } } }
+    LoginResponse: { type: object, required: [token], properties: { token: { type: string } } }
+    Employee:
+      type: object
+      required: [id, name, email, department, manager]
+      properties: { id: { type: string }, name: { type: string }, email: { type: string }, department: { type: string }, manager: { type: string } }
+    ImportRequest: { type: object, required: [csv], properties: { csv: { type: string }, dry_run: { type: boolean } } }
+    ImportRow:
+      type: object
+      required: [line, employee]
+      properties: { line: { type: integer }, employee: { $ref: '#/components/schemas/Employee' }, error: { type: string } }
+    ImportResult:
+      type: object
+      required: [rows, imported, errors, dry_run]
+      properties: { rows: { type: array, items: { $ref: '#/components/schemas/ImportRow' } }, imported: { type: integer }, errors: { type: integer }, dry_run: { type: boolean } }
+    RedFlag: { type: object, required: [text, hint], properties: { text: { type: string }, hint: { type: string } } }
+    Template:
+      type: object
+      required: [name, brand, category, difficulty, language, subject, body_html, red_flags]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        brand: { type: string }
+        category: { type: string }
+        difficulty: { type: integer, minimum: 1, maximum: 3 }
+        language: { type: string }
+        subject: { type: string }
+        body_html: { type: string }
+        red_flags: { type: array, items: { $ref: '#/components/schemas/RedFlag' } }
+    CampaignInput:
+      type: object
+      required: [name, template_id, departments]
+      properties:
+        name: { type: string }
+        template_id: { type: string }
+        departments: { type: array, items: { type: string } }
+        scheduled_at: { type: string, description: RFC 3339, empty to launch now }
+        lesson_id: { type: string }
+        base_url: { type: string }
+    Campaign:
+      type: object
+      required: [id, name, template_id, departments, status, total, sent, created_at]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        template_id: { type: string }
+        departments: { type: array, items: { type: string } }
+        scheduled_at: { type: string }
+        lesson_id: { type: string }
+        status: { type: string, enum: [draft, scheduled, sending, running, completed] }
+        base_url: { type: string }
+        total: { type: integer }
+        sent: { type: integer }
+        created_at: { type: string }
+    Funnel:
+      type: object
+      required: [sent, opened, clicked, submitted, reported]
+      properties: { sent: { type: integer }, opened: { type: integer }, clicked: { type: integer }, submitted: { type: integer }, reported: { type: integer } }
+    DeptRow:
+      allOf:
+        - { $ref: '#/components/schemas/Funnel' }
+        - type: object
+          required: [department, employees, click_rate, report_rate]
+          properties: { department: { type: string }, employees: { type: integer }, click_rate: { type: number }, report_rate: { type: number } }
+    Bucket: { type: object, required: [bucket, count], properties: { bucket: { type: string }, count: { type: integer } } }
+    Results:
+      type: object
+      required: [campaign, funnel, open_rate, click_rate, submit_rate, report_rate, time_to_click, by_department]
+      properties:
+        campaign: { $ref: '#/components/schemas/Campaign' }
+        funnel: { $ref: '#/components/schemas/Funnel' }
+        open_rate: { type: number }
+        click_rate: { type: number }
+        submit_rate: { type: number }
+        report_rate: { type: number }
+        time_to_click: { type: array, items: { $ref: '#/components/schemas/Bucket' } }
+        by_department: { type: array, items: { $ref: '#/components/schemas/DeptRow' } }
+    TrendPoint:
+      type: object
+      required: [campaign_id, name, date, click_rate, report_rate]
+      properties: { campaign_id: { type: string }, name: { type: string }, date: { type: string }, click_rate: { type: number }, report_rate: { type: number } }
+    Behaviour: { type: object, required: [kind, count], properties: { kind: { type: string }, count: { type: integer } } }
+    RiskyEmployee:
+      type: object
+      required: [employee_id, name, department, score, level]
+      properties: { employee_id: { type: string }, name: { type: string }, department: { type: string }, score: { type: integer }, level: { type: string, enum: [low, medium, high] } }
+    Insight:
+      type: object
+      required: [kind, rate, average]
+      properties: { kind: { type: string, enum: [dept_high_click, low_report_rate] }, department: { type: string }, ratio: { type: number }, rate: { type: number }, average: { type: number } }
+    Overview:
+      type: object
+      required: [employees, campaigns, total, click_rate, report_rate, departments, trend, behaviours, risky_employees, insights]
+      properties:
+        employees: { type: integer }
+        campaigns: { type: integer }
+        total: { $ref: '#/components/schemas/Funnel' }
+        click_rate: { type: number }
+        report_rate: { type: number }
+        departments: { type: array, items: { $ref: '#/components/schemas/DeptRow' } }
+        trend: { type: array, items: { $ref: '#/components/schemas/TrendPoint' } }
+        behaviours: { type: array, items: { $ref: '#/components/schemas/Behaviour' } }
+        risky_employees: { type: array, items: { $ref: '#/components/schemas/RiskyEmployee' } }
+        insights: { type: array, items: { $ref: '#/components/schemas/Insight' } }
+    Event:
+      type: object
+      required: [campaign_id, employee_id, kind, ts]
+      properties: { campaign_id: { type: string }, employee_id: { type: string }, kind: { type: string }, ts: { type: string } }
+    Lesson:
+      type: object
+      required: [employee_id, id, title, source, status, assigned_at]
+      properties: { employee_id: { type: string }, id: { type: string }, title: { type: string }, source: { type: string }, status: { type: string }, assigned_at: { type: string }, completed_at: { type: string } }
+    Timeline:
+      type: object
+      required: [employee, score, level, events, lessons]
+      properties:
+        employee: { $ref: '#/components/schemas/Employee' }
+        score: { type: integer }
+        level: { type: string, enum: [low, medium, high] }
+        events: { type: array, items: { $ref: '#/components/schemas/Event' } }
+        lessons: { type: array, items: { $ref: '#/components/schemas/Lesson' } }
+    Drill:
+      type: object
+      required: [campaign, first_name, brand, subject, language, red_flags]
+      properties: { campaign: { type: string }, first_name: { type: string }, brand: { type: string }, subject: { type: string }, language: { type: string }, red_flags: { type: array, items: { $ref: '#/components/schemas/RedFlag' } } }
+    MailEntry:
+      type: object
+      required: [key, to, subject, campaign]
+      properties: { key: { type: string }, to: { type: string }, subject: { type: string }, campaign: { type: string }, received_at: { type: string }, html: { type: string } }
