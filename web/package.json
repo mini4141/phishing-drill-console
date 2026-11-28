@@ -11,7 +11,8 @@
     "lint": "eslint .",
     "gen:api": "openapi-typescript ../api/openapi.yaml -o src/lib/api/schema.d.ts",
     "test:unit": "vitest run",
-    "test:e2e": "playwright test",
+    "test:e2e": "playwright test --project=e2e",
+    "test:visual": "playwright test --project=visual --project=storybook",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build -o storybook-static"
   },

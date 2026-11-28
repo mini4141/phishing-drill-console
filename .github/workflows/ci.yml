@@ -49,6 +49,11 @@ jobs:
         working-directory: web
       - run: pnpm build-storybook
         working-directory: web
+      - run: pnpm exec playwright install --with-deps chromium
+        working-directory: web
+      - name: Storybook interaction + axe checks
+        run: pnpm exec playwright test --project=storybook
+        working-directory: web
       - name: Chromatic
         if: ${{ env.CHROMATIC_PROJECT_TOKEN != '' }}
         run: pnpm dlx chromatic --exit-zero-on-changes
