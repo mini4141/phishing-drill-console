@@ -18,7 +18,7 @@ bash scripts/seed.sh
 if [ -f web/package.json ]; then
   (cd addin && pnpm install --frozen-lockfile >/dev/null && pnpm build >/dev/null)
   (cd web && pnpm install --frozen-lockfile >/dev/null)
-  start_bg web "$ROOT/.local/logs/web.log" node web/node_modules/vite/bin/vite.js dev --port 5173 --strictPort --root web
+  start_bg web "$ROOT/.local/logs/web.log" bash -c "cd web && exec node node_modules/vite/bin/vite.js dev --port 5173 --strictPort"
   wait_http http://localhost:5173/ web 60
 fi
 echo "up: console http://localhost:5173  mailpit http://localhost:8025  api http://localhost:8080"

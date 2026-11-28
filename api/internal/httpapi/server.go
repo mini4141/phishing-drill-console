@@ -2,6 +2,7 @@
 package httpapi
 
 import (
+	"context"
 	"encoding/json"
 	"log/slog"
 	"net/http"
@@ -57,7 +58,7 @@ func decodeBody(w http.ResponseWriter, r *http.Request, v any) bool {
 // Router builds the HTTP handler. Public routes: login, health, tracking, drill landing data, lesson completion, reports.
 func (s *Server) Router() http.Handler {
 	r := chi.NewRouter()
-	r.Use(middleware.Recoverer, accessLog)
+	r.Use(middleware.Recoverer, accessLog, detach)
 	health := func(w http.ResponseWriter, _ *http.Request) { writeJSON(w, 200, map[string]string{"status": "ok"}) }
 	r.Get("/healthz", health)
 	r.Get("/api/healthz", health)
@@ -92,6 +93,13 @@ func (s *Server) Router() http.Handler {
 		r.Get("/api/mailbox/message", s.mailboxMessage)
 	})
 	return r
+}
+
+// detach keeps writes going when the client or a dev proxy drops the connection mid-request.
+func detach(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		next.ServeHTTP(w, r.WithContext(context.WithoutCancel(r.Context())))
+	})
 }
 
 type statusWriter struct {

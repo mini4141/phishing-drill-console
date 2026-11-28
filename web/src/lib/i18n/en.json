@@ -1,0 +1,261 @@
+{
+  "app": { "name": "Phishing Drill Console" },
+  "common": {
+    "loading": "Loading…",
+    "retry": "Try again",
+    "save": "Save",
+    "back": "Back",
+    "next": "Next",
+    "none": "None",
+    "employees": "employees",
+    "department": "Department",
+    "all": "All"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "campaigns": "Campaigns",
+    "templates": "Templates",
+    "directory": "Directory",
+    "mailbox": "Mailbox",
+    "logout": "Sign out",
+    "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "skip": "Skip to content"
+  },
+  "login": {
+    "title": "Sign in",
+    "subtitle": "Security team console",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "error": "Wrong email or password.",
+    "hint": "Demo admin: admin@corp.test"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "notFound": "We could not find that page.",
+    "generic": "An unexpected error occurred. It has been reported.",
+    "home": "Back to dashboard",
+    "api": "The server could not complete the request."
+  },
+  "dashboard": {
+    "title": "Organisation overview",
+    "subtitle": "Where people click, where they report, and what to do next.",
+    "stat": {
+      "employees": "Employees",
+      "campaigns": "Campaigns run",
+      "clickRate": "Click rate",
+      "reportRate": "Report rate"
+    },
+    "insights": {
+      "title": "What to do next",
+      "none": "No risk hot-spots right now. Keep drilling.",
+      "dept_high_click": "{department} clicked {ratio}× more than average ({rate} vs {average}).",
+      "low_report_rate": "Only {rate} of recipients reported the email (target {average}).",
+      "assign": "Assign refresher lesson to {department}",
+      "assigning": "Assigning…",
+      "assigned": "Assigned to {count} employees",
+      "assignFailed": "Could not assign the lesson. Nothing was changed.",
+      "promote": "Review reporting guidance"
+    },
+    "heatmap": {
+      "title": "Department heatmap",
+      "soWhat": "Darker red means more clicks; darker green means more reports.",
+      "opened": "Opened",
+      "clicked": "Clicked",
+      "submitted": "Submitted",
+      "reported": "Reported"
+    },
+    "trend": {
+      "title": "Trend across campaigns",
+      "soWhat": "Click rate should fall and report rate should rise as training works.",
+      "click": "Click rate",
+      "report": "Report rate",
+      "aria": "Line chart of click rate and report rate per campaign"
+    },
+    "behaviours": {
+      "title": "Top risky behaviours",
+      "clicked": "Clicked the link",
+      "submitted": "Submitted the fake form",
+      "opened": "Opened the email",
+      "reported": "Reported the email"
+    },
+    "risky": {
+      "title": "Highest employee risk",
+      "score": "Risk score",
+      "none": "No activity yet."
+    }
+  },
+  "campaigns": {
+    "title": "Campaigns",
+    "new": "New campaign",
+    "empty": "No campaigns yet.",
+    "col": { "name": "Name", "status": "Status", "template": "Template", "targets": "Targets", "created": "Created" },
+    "status": {
+      "draft": "Draft",
+      "scheduled": "Scheduled",
+      "sending": "Sending",
+      "running": "Running",
+      "completed": "Completed"
+    },
+    "results": {
+      "title": "Campaign results",
+      "refresh": "Updates every few seconds while the campaign is active.",
+      "recipients": "{sent} of {total} delivered",
+      "scheduledFor": "Scheduled for {when}"
+    },
+    "funnel": {
+      "title": "Funnel",
+      "sent": "Sent",
+      "opened": "Opened",
+      "clicked": "Clicked",
+      "submitted": "Submitted",
+      "reported": "Reported",
+      "soWhat": "{clicked} of {sent} clicked ({clickRate}) while {reported} reported ({reportRate}).",
+      "cta": "See departments"
+    },
+    "ttc": {
+      "title": "Time to click",
+      "lt1m": "< 1 min",
+      "1to5m": "1–5 min",
+      "5to30m": "5–30 min",
+      "gt30m": "> 30 min",
+      "soWhat": "Most clicks happen {when}, so detection must be fast.",
+      "early": "within the first 5 minutes",
+      "late": "after the first 5 minutes",
+      "empty": "No clicks yet."
+    },
+    "byDept": { "title": "By department" }
+  },
+  "wizard": {
+    "title": "New campaign",
+    "steps": {
+      "template": "Template",
+      "targets": "Targets",
+      "schedule": "Schedule",
+      "lesson": "Landing and lesson",
+      "review": "Review"
+    },
+    "name": "Campaign name",
+    "namePlaceholder": "Q1 parcel notice",
+    "pickTemplate": "Choose a template",
+    "pickTargets": "Choose departments to target",
+    "targetCount": "{count} employees will receive this email",
+    "scheduleNow": "Launch now",
+    "scheduleLater": "Schedule for later",
+    "scheduleAt": "Date and time",
+    "lessonLabel": "Micro-lesson for people who click",
+    "lesson": { "default": "Standard 2-minute lesson with 3-question quiz", "quick": "Quick tips only" },
+    "landingNote": "Everyone who clicks sees: \"This was a phishing drill by your security team\".",
+    "review": "Review",
+    "launch": "Launch campaign",
+    "launching": "Launching…",
+    "schedule": "Schedule campaign",
+    "draftRestored": "Draft restored from your last visit.",
+    "discard": "Discard draft",
+    "error": {
+      "name": "Enter a campaign name.",
+      "template": "Choose a template.",
+      "targets": "Choose at least one department.",
+      "schedule": "Pick a time in the future.",
+      "launch": "The campaign could not be launched."
+    }
+  },
+  "templates": {
+    "title": "Templates",
+    "new": "New template",
+    "difficulty": "Difficulty {level}",
+    "language": "Language",
+    "empty": "No templates yet.",
+    "edit": "Edit",
+    "editor": {
+      "title": "Template editor",
+      "name": "Name",
+      "brand": "Fictional brand",
+      "category": "Category",
+      "difficulty": "Difficulty (1–3)",
+      "language": "Language (en or ja)",
+      "subject": "Subject",
+      "body": "HTML body",
+      "bodyHint": "Merge tags",
+      "flags": "Red flags (one per line, shown in the lesson)",
+      "preview": "Live preview",
+      "previewNote": "Rendered in a sandboxed frame with sample data. Links are disabled.",
+      "saved": "Template saved.",
+      "error": "Name, subject and body are required."
+    }
+  },
+  "directory": {
+    "title": "Directory",
+    "groups": "Departments",
+    "people": "People",
+    "col": { "name": "Name", "email": "Email", "department": "Department", "manager": "Manager", "risk": "Risk" },
+    "import": {
+      "title": "Import employees from CSV",
+      "hint": "Columns: name, email (@corp.test), department, manager.",
+      "choose": "CSV file",
+      "preview": "Preview",
+      "run": "Import {count} employees",
+      "rows": "{ok} valid, {bad} with errors",
+      "done": "Imported {count} employees.",
+      "line": "Line {line}",
+      "err": {
+        "name_and_department_required": "Name and department are required.",
+        "email_must_be_corp_test": "Email must end with @corp.test."
+      }
+    }
+  },
+  "employee": {
+    "title": "Employee risk",
+    "score": "Risk score",
+    "level": { "low": "Low", "medium": "Medium", "high": "High" },
+    "timeline": "Timeline",
+    "lessons": "Lessons",
+    "noEvents": "No events yet.",
+    "noLessons": "No lessons yet.",
+    "lessonStatus": { "assigned": "Assigned", "completed": "Completed" },
+    "events": {
+      "sent": "Received a drill email",
+      "opened": "Opened the email",
+      "clicked": "Clicked the link",
+      "submitted": "Submitted the fake form",
+      "reported": "Reported the email",
+      "lesson_completed": "Completed the micro-lesson quiz"
+    }
+  },
+  "mailbox": {
+    "title": "Simulated mailbox",
+    "note": "No real email is sent. Cloud deliveries are rendered here.",
+    "local": "Local mode: open Mailpit at http://localhost:8025 to read the simulated emails.",
+    "empty": "No messages yet.",
+    "to": "To",
+    "pick": "Select a message to read it."
+  },
+  "drill": {
+    "banner": "This was a phishing drill by your security team",
+    "hello": "Hi {name}, no harm done. Here is what to look for next time.",
+    "email": "The email you received",
+    "flagsTitle": "Red flags in this email",
+    "quizTitle": "2-minute check",
+    "q1": "You get an unexpected message that says you must act within 24 hours. What should you do?",
+    "q1a": "Click quickly before it expires",
+    "q1b": "Stop, verify through a channel you already trust",
+    "q1c": "Forward it to everyone",
+    "q2": "Where should you look first to judge a link?",
+    "q2a": "The sender's display name",
+    "q2b": "The real destination when you hover over the link",
+    "q2c": "The brand logo",
+    "q3": "You suspect a phishing email. What is the best next step?",
+    "q3a": "Delete it and say nothing",
+    "q3b": "Reply to the sender",
+    "q3c": "Use the Report phishing button",
+    "submit": "Check my answers",
+    "result": "You got {score} of 3 right.",
+    "done": "Thanks. Your lesson is recorded.",
+    "pickAll": "Answer all three questions.",
+    "invalid": "This link is not valid."
+  },
+  "addin": { "title": "Report phishing" }
+}

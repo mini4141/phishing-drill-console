@@ -1,0 +1,261 @@
+{
+  "app": { "name": "フィッシング訓練コンソール" },
+  "common": {
+    "loading": "読み込み中…",
+    "retry": "再試行",
+    "save": "保存",
+    "back": "戻る",
+    "next": "次へ",
+    "none": "なし",
+    "employees": "名",
+    "department": "部署",
+    "all": "すべて"
+  },
+  "nav": {
+    "dashboard": "ダッシュボード",
+    "campaigns": "キャンペーン",
+    "templates": "テンプレート",
+    "directory": "ディレクトリ",
+    "mailbox": "メールボックス",
+    "logout": "サインアウト",
+    "language": "言語",
+    "theme": "テーマ",
+    "themeLight": "ライト",
+    "themeDark": "ダーク",
+    "skip": "本文へスキップ"
+  },
+  "login": {
+    "title": "サインイン",
+    "subtitle": "セキュリティチーム用コンソール",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "submit": "サインイン",
+    "error": "メールアドレスまたはパスワードが違います。",
+    "hint": "デモ管理者: admin@corp.test"
+  },
+  "error": {
+    "title": "問題が発生しました",
+    "notFound": "ページが見つかりません。",
+    "generic": "予期しないエラーが発生しました。報告済みです。",
+    "home": "ダッシュボードへ戻る",
+    "api": "サーバーがリクエストを完了できませんでした。"
+  },
+  "dashboard": {
+    "title": "組織の概要",
+    "subtitle": "どこでクリックされ、どこで報告され、次に何をすべきかを示します。",
+    "stat": {
+      "employees": "従業員数",
+      "campaigns": "実施キャンペーン",
+      "clickRate": "クリック率",
+      "reportRate": "報告率"
+    },
+    "insights": {
+      "title": "次のアクション",
+      "none": "今は重点的なリスクはありません。訓練を続けましょう。",
+      "dept_high_click": "{department}のクリック率は平均の{ratio}倍です（{rate}、平均{average}）。",
+      "low_report_rate": "メールを報告した受信者は{rate}のみです（目標{average}）。",
+      "assign": "{department}に復習レッスンを割り当てる",
+      "assigning": "割り当て中…",
+      "assigned": "{count}名に割り当てました",
+      "assignFailed": "レッスンを割り当てられませんでした。変更はありません。",
+      "promote": "報告ガイドを確認する"
+    },
+    "heatmap": {
+      "title": "部署別ヒートマップ",
+      "soWhat": "赤が濃いほどクリックが多く、緑が濃いほど報告が多いことを示します。",
+      "opened": "開封",
+      "clicked": "クリック",
+      "submitted": "入力送信",
+      "reported": "報告"
+    },
+    "trend": {
+      "title": "キャンペーン別の推移",
+      "soWhat": "訓練が効けばクリック率は下がり、報告率は上がります。",
+      "click": "クリック率",
+      "report": "報告率",
+      "aria": "キャンペーンごとのクリック率と報告率の折れ線グラフ"
+    },
+    "behaviours": {
+      "title": "リスクの高い行動",
+      "clicked": "リンクをクリック",
+      "submitted": "偽フォームを送信",
+      "opened": "メールを開封",
+      "reported": "メールを報告"
+    },
+    "risky": {
+      "title": "リスクの高い従業員",
+      "score": "リスクスコア",
+      "none": "まだ活動がありません。"
+    }
+  },
+  "campaigns": {
+    "title": "キャンペーン",
+    "new": "新規キャンペーン",
+    "empty": "キャンペーンはまだありません。",
+    "col": { "name": "名前", "status": "状態", "template": "テンプレート", "targets": "対象", "created": "作成日時" },
+    "status": {
+      "draft": "下書き",
+      "scheduled": "予約済み",
+      "sending": "送信中",
+      "running": "実施中",
+      "completed": "完了"
+    },
+    "results": {
+      "title": "キャンペーン結果",
+      "refresh": "実施中は数秒ごとに更新されます。",
+      "recipients": "{total}件中{sent}件を配信済み",
+      "scheduledFor": "{when}に予約"
+    },
+    "funnel": {
+      "title": "ファネル",
+      "sent": "送信",
+      "opened": "開封",
+      "clicked": "クリック",
+      "submitted": "入力送信",
+      "reported": "報告",
+      "soWhat": "{sent}件中{clicked}件がクリック（{clickRate}）、{reported}件が報告（{reportRate}）。",
+      "cta": "部署別を見る"
+    },
+    "ttc": {
+      "title": "クリックまでの時間",
+      "lt1m": "1分未満",
+      "1to5m": "1〜5分",
+      "5to30m": "5〜30分",
+      "gt30m": "30分超",
+      "soWhat": "クリックの多くは{when}に発生するため、検知は素早く行う必要があります。",
+      "early": "最初の5分以内",
+      "late": "最初の5分以降",
+      "empty": "まだクリックはありません。"
+    },
+    "byDept": { "title": "部署別" }
+  },
+  "wizard": {
+    "title": "新規キャンペーン",
+    "steps": {
+      "template": "テンプレート",
+      "targets": "対象",
+      "schedule": "スケジュール",
+      "lesson": "ランディングとレッスン",
+      "review": "確認"
+    },
+    "name": "キャンペーン名",
+    "namePlaceholder": "第1四半期 荷物通知",
+    "pickTemplate": "テンプレートを選択",
+    "pickTargets": "対象の部署を選択",
+    "targetCount": "{count}名がこのメールを受信します",
+    "scheduleNow": "今すぐ開始",
+    "scheduleLater": "後で開始を予約",
+    "scheduleAt": "日時",
+    "lessonLabel": "クリックした人向けのマイクロレッスン",
+    "lesson": { "default": "標準の2分レッスン（3問クイズ付き）", "quick": "ヒントのみ" },
+    "landingNote": "クリックした人には「これはセキュリティチームによるフィッシング訓練でした」と表示されます。",
+    "review": "確認",
+    "launch": "キャンペーンを開始",
+    "launching": "開始中…",
+    "schedule": "キャンペーンを予約",
+    "draftRestored": "前回の下書きを復元しました。",
+    "discard": "下書きを破棄",
+    "error": {
+      "name": "キャンペーン名を入力してください。",
+      "template": "テンプレートを選択してください。",
+      "targets": "部署を1つ以上選択してください。",
+      "schedule": "未来の日時を指定してください。",
+      "launch": "キャンペーンを開始できませんでした。"
+    }
+  },
+  "templates": {
+    "title": "テンプレート",
+    "new": "新規テンプレート",
+    "difficulty": "難易度 {level}",
+    "language": "言語",
+    "empty": "テンプレートはまだありません。",
+    "edit": "編集",
+    "editor": {
+      "title": "テンプレートエディタ",
+      "name": "名前",
+      "brand": "架空のブランド",
+      "category": "カテゴリ",
+      "difficulty": "難易度（1〜3）",
+      "language": "言語（en または ja）",
+      "subject": "件名",
+      "body": "HTML本文",
+      "bodyHint": "差し込みタグ",
+      "flags": "危険信号（1行に1つ、レッスンで表示）",
+      "preview": "ライブプレビュー",
+      "previewNote": "サンプルデータでサンドボックス内に表示しています。リンクは無効です。",
+      "saved": "テンプレートを保存しました。",
+      "error": "名前、件名、本文は必須です。"
+    }
+  },
+  "directory": {
+    "title": "ディレクトリ",
+    "groups": "部署",
+    "people": "従業員",
+    "col": { "name": "名前", "email": "メール", "department": "部署", "manager": "上長", "risk": "リスク" },
+    "import": {
+      "title": "CSVから従業員をインポート",
+      "hint": "列: name, email（@corp.test）, department, manager",
+      "choose": "CSVファイル",
+      "preview": "プレビュー",
+      "run": "{count}名をインポート",
+      "rows": "有効{ok}件、エラー{bad}件",
+      "done": "{count}名をインポートしました。",
+      "line": "{line}行目",
+      "err": {
+        "name_and_department_required": "名前と部署は必須です。",
+        "email_must_be_corp_test": "メールは @corp.test で終わる必要があります。"
+      }
+    }
+  },
+  "employee": {
+    "title": "従業員のリスク",
+    "score": "リスクスコア",
+    "level": { "low": "低", "medium": "中", "high": "高" },
+    "timeline": "タイムライン",
+    "lessons": "レッスン",
+    "noEvents": "イベントはまだありません。",
+    "noLessons": "レッスンはまだありません。",
+    "lessonStatus": { "assigned": "割り当て済み", "completed": "完了" },
+    "events": {
+      "sent": "訓練メールを受信",
+      "opened": "メールを開封",
+      "clicked": "リンクをクリック",
+      "submitted": "偽フォームを送信",
+      "reported": "メールを報告",
+      "lesson_completed": "マイクロレッスンのクイズを完了"
+    }
+  },
+  "mailbox": {
+    "title": "模擬メールボックス",
+    "note": "実際のメールは送信されません。クラウドでの配信はここに表示されます。",
+    "local": "ローカルモード: 模擬メールは http://localhost:8025 の Mailpit で確認してください。",
+    "empty": "メッセージはまだありません。",
+    "to": "宛先",
+    "pick": "メッセージを選択して読みます。"
+  },
+  "drill": {
+    "banner": "これはセキュリティチームによるフィッシング訓練でした",
+    "hello": "{name}さん、被害はありません。次回見分けるポイントを確認しましょう。",
+    "email": "受信したメール",
+    "flagsTitle": "このメールの危険信号",
+    "quizTitle": "2分チェック",
+    "q1": "24時間以内の対応を求める予期しないメッセージが届きました。どうしますか？",
+    "q1a": "期限が切れる前にすぐクリックする",
+    "q1b": "手を止め、信頼できる別の経路で確認する",
+    "q1c": "全員に転送する",
+    "q2": "リンクを判断するとき、最初に何を見ますか？",
+    "q2a": "送信者の表示名",
+    "q2b": "リンクにカーソルを合わせたときの実際の宛先",
+    "q2c": "ブランドのロゴ",
+    "q3": "フィッシングメールだと疑いました。最善の対応は？",
+    "q3a": "削除して何もしない",
+    "q3b": "送信者に返信する",
+    "q3c": "フィッシング報告ボタンを使う",
+    "submit": "答えを確認",
+    "result": "3問中{score}問正解です。",
+    "done": "ありがとうございます。レッスンを記録しました。",
+    "pickAll": "3問すべてに答えてください。",
+    "invalid": "このリンクは無効です。"
+  },
+  "addin": { "title": "フィッシングを報告" }
+}

@@ -128,6 +128,11 @@ func list[T any](ctx context.Context, s *Store, pk, prefix, index string) ([]T, 
 	} else {
 		in.ConsistentRead = aws.Bool(true)
 	}
+	if prefix == "" { // begins_with needs a non-empty operand
+		in.KeyConditionExpression = aws.String("#p = :p")
+		delete(in.ExpressionAttributeNames, "#s")
+		delete(in.ExpressionAttributeValues, ":s")
+	}
 	var res []T
 	p := dynamodb.NewQueryPaginator(s.db, in)
 	for p.HasMorePages() {
